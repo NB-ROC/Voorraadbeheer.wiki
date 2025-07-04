@@ -14,7 +14,9 @@ Volg deze stappen om het voorraadbeheersysteem lokaal te installeren
 
 ## 3. Dependencies installeren
 `composer install`
+
 `npm install`
+
 `npm run dev`
 
 ## 4. .env bestand aanmaken
