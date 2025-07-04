@@ -12,13 +12,13 @@ Volg deze stappen om het voorraadbeheersysteem lokaal te installeren
 `cd Voorraadbeheer`
 
 ## 3. Dependencies installeren
-`composer install
-npm install
-npm run dev`
+`composer install`
+`npm install`
+`npm run dev`
 
 ## 4. .env bestand aanmaken
 `cp .env.example .env`
-Pas eventueel de databasegegevens aan in .env.
+/nPas eventueel de databasegegevens aan in .env.
 
 ## 5. Application key genereren
 `php artisan key:generate`
