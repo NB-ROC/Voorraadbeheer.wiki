@@ -8,8 +8,8 @@ Volg deze stappen om het voorraadbeheersysteem lokaal te installeren
 * Laravel
 
 ## 2. Project clonen
-`git clone https://github.com/NB-ROC/Voorraadbeheer.git
-cd Voorraadbeheer`
+`git clone https://github.com/NB-ROC/Voorraadbeheer.git`
+`cd Voorraadbeheer`
 
 ## 3. Dependencies installeren
 `composer install
