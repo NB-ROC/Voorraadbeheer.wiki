@@ -18,7 +18,7 @@ Volg deze stappen om het voorraadbeheersysteem lokaal te installeren
 
 ## 4. .env bestand aanmaken
 `cp .env.example .env`
-/nPas eventueel de databasegegevens aan in .env.
+Pas eventueel de databasegegevens aan in .env.
 
 ## 5. Application key genereren
 `php artisan key:generate`
