@@ -9,6 +9,7 @@ Volg deze stappen om het voorraadbeheersysteem lokaal te installeren
 
 ## 2. Project clonen
 `git clone https://github.com/NB-ROC/Voorraadbeheer.git`
+
 `cd Voorraadbeheer`
 
 ## 3. Dependencies installeren
@@ -18,6 +19,7 @@ Volg deze stappen om het voorraadbeheersysteem lokaal te installeren
 
 ## 4. .env bestand aanmaken
 `cp .env.example .env`
+
 Pas eventueel de databasegegevens aan in .env.
 
 ## 5. Application key genereren
